@@ -29,6 +29,7 @@
     display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;
     margin:14px 0 18px;
   }
+  .card .toolbar{margin:10px 0 2px}
   button{
     font-family:inherit;font-size:17px;font-weight:bold;cursor:pointer;
     border:none;border-radius:12px;padding:10px 22px;
@@ -136,6 +137,7 @@
     .sub{font-size:14px}
     .tag{font-size:13px;padding:2px 12px}
     .toolbar{gap:8px;margin:10px 0 12px}
+    .card .toolbar{margin:8px 0 2px}
     button{font-size:16px;padding:12px 18px;min-height:46px;flex:1 1 auto}
     button.small{font-size:14px;padding:10px 12px;min-height:40px}
     select{font-size:15px;padding:11px 8px;width:100%;max-width:100%}
@@ -172,17 +174,6 @@
     <div class="tag">四年级 · 假设法入门</div>
   </header>
 
-  <div class="toolbar">
-    <select id="preset" aria-label="选择题目">
-      <option value="0">经典题：35个头，94只脚</option>
-      <option value="1">练一练：20个头，56只脚</option>
-      <option value="2">挑战题：12个头，34只脚</option>
-    </select>
-    <button id="next">下一步 →</button>
-    <button id="auto" class="ghost">自动演示</button>
-    <button id="reset" class="ghost small">重置</button>
-  </div>
-
   <div class="steps" id="steps"></div>
   <div class="swipeTip">在图上左右滑动也能切换步骤</div>
 
@@ -210,6 +201,16 @@
         <div class="counter"><div class="lab">头的个数</div><div class="num" id="cHead">35</div></div>
         <div class="counter hot"><div class="lab">地上还有多少只脚</div><div class="num" id="cFoot">94</div></div>
         <div class="counter"><div class="lab">哨声</div><div class="num" id="cWhistle">0</div></div>
+      </div>
+      <div class="toolbar">
+        <select id="preset" aria-label="选择题目">
+          <option value="0">经典题：35个头，94只脚</option>
+          <option value="1">练一练：20个头，56只脚</option>
+          <option value="2">挑战题：12个头，34只脚</option>
+        </select>
+        <button id="next">下一步 →</button>
+        <button id="auto" class="ghost">自动演示</button>
+        <button id="reset" class="ghost small">重置</button>
       </div>
     </div>
 
